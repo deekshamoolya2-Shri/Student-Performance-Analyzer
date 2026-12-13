@@ -59,7 +59,7 @@ git clone https://github.com/deekshamoolya2-Shri/Student-Performance-Analyzer.gi
 2. Navigate to the project folder:
 
 ```bash
-cd Student_Performance_Analyser
+cd Student-Performance-Analyser
 ```
 
 3. Install the required libraries:
@@ -99,7 +99,7 @@ Phase 1: Basic Setup – Completed
 
 Phase 2: Performance Analysis – Completed
 
-Phase 3: Data Visualization – In Progress
+Phase 3: Data Visualization – Completed
 
 ## Author
 
